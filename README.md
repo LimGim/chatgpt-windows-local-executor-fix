@@ -1,4 +1,4 @@
-# Windows Work executor persistence • v0.1.0-rc.1 • Private review
+# Windows Work executor persistence • v0.1.0
 
 [中文说明](README.zh-CN.md) · [Investigation](docs/investigation.md) · [Validation](docs/validation.md) · [Troubleshooting](docs/troubleshooting.md)
 

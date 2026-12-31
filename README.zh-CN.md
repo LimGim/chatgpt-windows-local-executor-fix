@@ -1,6 +1,6 @@
 # Windows 上的 ChatGPT Work 本地执行器身份持久化
 
-**v0.1.0-rc.1 私有审阅稿** · [English](README.md) · [完整调查与三张网络原理图](docs/investigation.md) · [实验记录](docs/validation.md) · [排障](docs/troubleshooting.md)
+**v0.1.0** · [English](README.md) · [完整调查与三张网络原理图](docs/investigation.md) · [实验记录](docs/validation.md) · [排障](docs/troubleshooting.md)
 
 新建 Work 对话能读本机目录，退出桌面客户端再回到同一条对话，却只能看到 Linux。我们在一台 Windows 电脑上定位到了安装身份文件持久化失败。手动创建缺失的专用身份文件后，用户报告电脑重启后 3/3 条受测对话均可使用本机。原先受影响的旧对话仍未恢复。
 

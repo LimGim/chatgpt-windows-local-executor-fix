@@ -1,6 +1,6 @@
 # Windows 上的 Codex 反复重连与 ChatGPT Work 本地连接丢失
 
-**排查记录与临时解决方案 · 中文审阅稿 v0.1.0-rc.1 · 2026-12-31**
+**排查记录与临时解决方案 · 中文版 v0.1.0 · 2026-12-31**
 
 我们在同一台 Windows 电脑上遇到两种容易混淆的故障。Codex 发送请求后反复显示 `Reconnecting… 1/5` 到 `5/5`，等很久才开始响应。ChatGPT Work 则能在新对话中访问本地文件，重启客户端再打开原对话时，却可能只得到云端 Linux 环境。
 
@@ -140,4 +140,4 @@ EXDEV
 - [4] [TUN 与自动路由技术文档](https://wiki.metacubex.one/en/config/inbound/tun/)
 - [5] [OpenAI · 本地工作同步与已有任务的限制](https://help.openai.com/en/articles/20001548-agent-security-and-local-work-sync-in-chatgpt)
 - 视频中的 TUN 方法与重试机制属于社区资料，本机未独立验证全部推测。
-- 本文未收录原始日志、聊天正文、真实标识、用户名或个人绝对路径。审阅稿尚未发布。
+- 本文未收录原始日志、聊天正文、真实标识、用户名或个人绝对路径。
